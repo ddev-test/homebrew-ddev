@@ -5,15 +5,15 @@
 class Ddev < Formula
   desc "DDEV"
   homepage "https://github.com/ddev-test/ddev"
-  version "1.109.7"
-  license "Apache 2"
+  version "1.109.8"
+  license "Apache-2.0"
 
   depends_on "mkcert"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ddev-test/ddev/releases/download/v1.109.7/ddev_macos-amd64.v1.109.7.tar.gz"
-      sha256 "85dcd68ea545d9184988f30b4a300f778b0105f4a1bc5ae312053f7afb1b685f"
+      url "https://github.com/ddev-test/ddev/releases/download/v1.109.8/ddev_macos-amd64.v1.109.8.tar.gz"
+      sha256 "e2024a392d11800aa08260e6ff55e220c9ba6974ad5da41673637ac2ebfd6c37"
 
       define_method(:install) do
         if build.head?
@@ -38,8 +38,8 @@ class Ddev < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ddev-test/ddev/releases/download/v1.109.7/ddev_macos-arm64.v1.109.7.tar.gz"
-      sha256 "e101ae2ccb87e71d0577140dca120a4b3ec3fddb6d3f214ef3e4137876678bd4"
+      url "https://github.com/ddev-test/ddev/releases/download/v1.109.8/ddev_macos-arm64.v1.109.8.tar.gz"
+      sha256 "fbe298a360a66ed8b812597c457e1fb8a0c861637527288492c1551decd4eee8"
 
       define_method(:install) do
         if build.head?
@@ -67,8 +67,8 @@ class Ddev < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ddev-test/ddev/releases/download/v1.109.7/ddev_linux-amd64.v1.109.7.tar.gz"
-      sha256 "09cce375b231d625897974f358f400e79609c5512c835e0055e3d1e6b04a0748"
+      url "https://github.com/ddev-test/ddev/releases/download/v1.109.8/ddev_linux-amd64.v1.109.8.tar.gz"
+      sha256 "5a47a64d31f1f22f332670b6b79de976e16ab816df2bc0cbc78af3b3468fc7f2"
       define_method(:install) do
         if build.head?
             system "sh", "-c", "git fetch --unshallow >/dev/null 2>&1" if File.exist?("#{HOMEBREW_REPOSITORY}/.git/shallow")
@@ -92,8 +92,8 @@ class Ddev < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ddev-test/ddev/releases/download/v1.109.7/ddev_linux-arm64.v1.109.7.tar.gz"
-      sha256 "d27fff6f798349336c873785f7cdd60e290a7490d17809a5d7538da4faea1f2a"
+      url "https://github.com/ddev-test/ddev/releases/download/v1.109.8/ddev_linux-arm64.v1.109.8.tar.gz"
+      sha256 "31689493b7ecc37c33f560d3bbb451730047cc249eef79e2df170e32644f1fa3"
       define_method(:install) do
         if build.head?
             system "sh", "-c", "git fetch --unshallow >/dev/null 2>&1" if File.exist?("#{HOMEBREW_REPOSITORY}/.git/shallow")
